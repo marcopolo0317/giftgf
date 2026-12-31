@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#12081f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>For You, Sevgilim✨</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+<!-- ============ LOCK SCREEN BARRIER ============ -->
+<div id="unlock-flash"></div>
+<canvas id="fireworks"></canvas>
+<div id="lock-screen">
+  <div class="gift">🎁</div>
+  <div class="locked-title">This gift is still wrapped...</div>
+  <div class="locked-sub">Something is waiting for you at midnight. Come back when the countdown reaches zero — and no peeking early! 😉</div>
+  <div class="lock-countdown">
+    <div class="cd"><div class="num" id="lk-d">--</div><div class="lbl">Days</div></div>
+    <div class="cd"><div class="num" id="lk-h">--</div><div class="lbl">Hours</div></div>
+    <div class="cd"><div class="num" id="lk-m">--</div><div class="lbl">Mins</div></div>
+    <div class="cd"><div class="num" id="lk-s">--</div><div class="lbl">Secs</div></div>
+  </div>
+  <div class="ribbon">✦ unlocks at midnight, new year's eve ✦</div>
+</div>
+
+<!-- ============ HERO ============ -->
+<div class="hero">
+ <div class="small">✦ A little app, just for you ✦</div>
+ <h1>Happy New Year and 30TH Months!!,<br>My Love</h1>
+ <div class="names">Jilliane &nbsp;♡&nbsp; Vincent &nbsp;—&nbsp; forever &amp; always</div>
+ <div class="scroll-hint">SCROLL FOR OUR STORY ↓</div>
+</div>
+
+<!-- ============ US IN NUMBERS ============ -->
+<section>
+ <div class="kicker reveal">Us, in numbers</div>
+ <h2 class="reveal">Every Second With You Counts</h2>
+ <p class="sub reveal">Since the day we became us, this is how much love has happened.</p>
+ <div class="stats reveal" id="stats"></div>
+</section>
+
+<!-- ============ GALLERY (photos — edit list in js/script.js) ============ -->
+<section>
+ <div class="kicker reveal">Little pieces of us</div>
+ <h2 class="reveal">Our Photo Wall</h2>
+ <p class="sub reveal">Our favorite pictures together.</p>
+ <div class="gallery" id="gallery"></div>
+</section>
+
+<!-- ============ REASONS ============ -->
+<section>
+ <div class="kicker reveal">Why I love you</div>
+ <h2 class="reveal">5 Little Reasons</h2>
+ <p class="sub reveal">One for every week of the year — and counting.</p>
+ <div class="reasons">
+    <div class="reason reveal">The way your eyes light up when you talk about something you love.</div>
+    <div class="reason reveal">Your laugh — it's my favorite sound in the entire world.</div>
+    <div class="reason reveal">How you make ordinary days feel like something special.</div>
+    <div class="reason reveal">You believe in me even when I don't believe in myself.</div>
+    <div class="reason reveal">The way you scrunch your nose when you're concentrating.</div>
+    <div class="reason reveal">How safe and calm I feel just being next to you.</div>
+    <div class="reason reveal">You remember the little things I say and never let them go.</div>
+    <div class="reason reveal">Your terrible, wonderful jokes that I pretend not to love.</div>
+    <div class="reason reveal">How kind you are — to strangers, to animals, to everyone.</div>
+    <div class="reason reveal">The way you hug me like you never want to let go.</div>
+    <div class="reason reveal">You make me want to be a better person, every single day.</div>
+    <div class="reason reveal">How your hand always finds mine without us looking.</div>
+    <div class="reason reveal">How passionate you get about the things you care about.</div>
+    <div class="reason reveal">You turn my worst days around with one single message.</div>
+    <div class="reason reveal">The way you dance when you think nobody's watching.</div>
+    <div class="reason reveal">Your patience with me, even when I really don't deserve it.</div>
+    <div class="reason reveal">How you steal my food like it's yours. It's ours, apparently.</div>
+    <div class="reason reveal">You dream big and you make me want to dream bigger.</div>
+    <div class="reason reveal">The way you say my name like it means something.</div>
+    <div class="reason reveal">How brave you are, even when you don't feel like it.</div>
+    <div class="reason reveal">Your heart. It's the most beautiful thing about you.</div>
+    <div class="reason reveal">How we can talk about anything and nothing for hours.</div>
+    <div class="reason reveal">You make everywhere feel like home.</div>
+    <div class="reason reveal">The little texts you send just to say you're thinking of me.</div>
+    <div class="reason reveal">How you always know when something's wrong, even in silence.</div>
+    <div class="reason reveal">Your strength. You handle more than you ever let on.</div>
+    <div class="reason reveal">The way you get excited about tiny things like it's Christmas.</div>
+    <div class="reason reveal">You love me on my best days and my worst ones too.</div>
+    <div class="reason reveal">How you fall asleep mid-conversation and deny it after.</div>
+    <div class="reason reveal">Your smile when you first see me. Every. Single. Time.</div>
+    <div class="reason reveal">How you make me laugh until my cheeks hurt.</div>
+    <div class="reason reveal">The playlists you make me. I know you think about me in songs.</div>
+    <div class="reason reveal">How you challenge me and cheer for me at the same time.</div>
+    <div class="reason reveal">You never make me feel like too much or not enough.</div>
+    <div class="reason reveal">How beautiful you look without even trying.</div>
+    <div class="reason reveal">The way you take care of the people you love.</div>
+    <div class="reason reveal">Your weird habits that somehow make me love you more.</div>
+    <div class="reason reveal">How excited you are to get married.</div>
+    <div class="reason reveal">You forgave me when I didn't deserve it.</div>
+    <div class="reason reveal">The way you bites me randomly.</div>
+    <div class="reason reveal">How you get excited planning our future together.</div>
+    <div class="reason reveal">Your honesty, even when it's hard to hear.</div>
+    <div class="reason reveal">The photos you take of me when I'm not looking.</div>
+    <div class="reason reveal">How you make even the boring errands feel like dates.</div>
+    <div class="reason reveal">Your goodnight messages. I sleep better because of them.</div>
+    <div class="reason reveal">The way you believe in "us" on the days I doubt everything.</div>
+    <div class="reason reveal">How warm you are — literally and figuratively.</div>
+    <div class="reason reveal">You chose me. And somehow, you keep choosing me.</div>
+    <div class="reason reveal">Because loving you is the easiest thing I've ever done.</div>
+    <div class="reason reveal">Because you are, and will always be, my favorite person.</div>
+ </div>
+</section>
+
+<!-- ============ MUSIC ============ -->
+<section>
+ <div class="kicker reveal">Our soundtrack</div>
+ <h2 class="reveal">The Songs That Are Ours</h2>
+ <p class="sub reveal">Every love story needs a playlist. Ours sounds like this.</p>
+ <div class="songs">
+    <button class="song reveal" type="button" data-audio="music/10cm – Spring Snow (봄눈) [Lovely Runner OST Part 8] [Rom Eng Lyric].mp3" aria-pressed="false">
+      <div class="cover">▶</div>
+      <div><div class="t">Spring Snow (봄눈)</div><div class="a">10cm</div></div>
+      <div class="why">"the song playing when we first kissed"</div>
+    </button>
+    <button class="song reveal" type="button" data-audio="music/Gabriela Bee x Powfu - BLUE (Official Lyric Video).mp3" aria-pressed="false">
+      <div class="cover">▶</div>
+      <div><div class="t">BLUE</div><div class="a">Gabriela Bee x Powfu</div></div>
+      <div class="why">"our road trip anthem"</div>
+    </button>
+    <button class="song reveal" type="button" data-audio="music/wave to earth - love. (Official Lyric Video).mp3" aria-pressed="false">
+      <div class="cover">▶</div>
+      <div><div class="t">love.</div><div class="a">wave to earth</div></div>
+      <div class="why">"the one you always hum without noticing"</div>
+    </button>
+ </div>
+ <div class="player reveal">
+    <p id="song-status" role="status" style="color:#b7a3d6;font-size:.85rem;margin-bottom:10px;">🎧 Choose a song above, then use the player controls.</p>
+    <audio id="song-player" controls preload="none">Your browser doesn't support audio.</audio>
+ </div>
+</section>
+
+<!-- ============ PROMISE ============ -->
+<section class="promise">
+ <div class="kicker reveal">Into the new year</div>
+ <h2 class="reveal">My Promise to You</h2>
+ <p class="big-quote reveal">"This year, and every year after, I promise to keep choosing you —<br>
+  to hold your hand on the good days, and <em>hold you tighter</em> on the hard ones.<br>
+  Whatever the new year brings, <em>we face it together.</em>"</p>
+</section>
+
+<!-- ============ LETTER (the grand finale before the button) ============ -->
+<section>
+ <div class="kicker reveal">A letter from my heart</div>
+ <h2 class="reveal">To My Favorite Person</h2>
+ <div class="letter reveal">
+    <div class="salut">My dearest,</div>
+    <p>As this year comes to an end, I found myself thinking about all the little moments that made it beautiful — and every single one of them has you in it. Your laugh, your voice, the way you look at me like I'm home. I couldn't let the year end without giving you something that says what I feel better than words ever could.</p>
+    <p>This little website is my gift to you. Inside it lives everything I never want to forget: our memories, our songs, the thousand reasons I fall for you over and over. Whenever you miss me, open this page. I'll be right here in every word of it.</p>
+    <p>Thank you for being my calm and my chaos, my best friend and my greatest adventure. Here's to another year of us — more laughing until we can't breathe, more silly arguments about nothing, more slow mornings and midnight talks.</p>
+    <p><strong>I love you. Yesterday, today, and every year after this one.</strong></p>
+    <div class="sign">Forever yours, Your Name ♡</div>
+ </div>
+</section>
+
+<!-- ============ FINALE ============ -->
+<div class="finale reveal">
+ <button class="btn" onclick="surprise()">🎁 Click Me, My Love</button>
+ <div id="surprise-msg">I love you more than yesterday, less than tomorrow. Happy New Year, baby ♡</div>
+ <div class="install-action">
+  <button class="btn" id="install-app" type="button" hidden>📲 Install this app</button>
+  <p class="gallery-hint">If the install button isn’t available, open your browser menu and choose “Add to Home Screen” or “Install app.”</p>
+ </div>
+</div>
+
+<footer>Made with 💗 by Your Name · For Her · New Year's Eve</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
